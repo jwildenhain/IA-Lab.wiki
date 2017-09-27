@@ -1,6 +1,3 @@
 # Welcome to the IA-Lab wiki!
 
-
-
-## Tutorials
-### Pellet
+Olala we need to add content :)
